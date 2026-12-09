@@ -531,3 +531,8 @@ Try to answer before opening the answers.
 ### Source note
 
 Guideline recommendations, trial results, drug-label instructions, and consensus dose-modification examples are identified separately above. PCV laboratory thresholds and reductions vary among validated protocols; the active institutional order set and oncology pharmacy review govern an individual prescription. This lesson is an educational reference and does not replace patient-specific multidisciplinary care.
+
+
+### December 9, 2026 prescribing supplement
+
+See the [PCV reference](therapies.html#glioma) and [IDH inhibitor reference](therapies.html#idh) for published dosing schedules and monitoring. Institutional variants must be checked separately.
