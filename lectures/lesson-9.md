@@ -715,3 +715,8 @@ Try to answer before opening the answers.
 ### Source and safety note
 
 Guideline recommendations, trial regimens, consensus rescue thresholds, and expert-practice distinctions are labeled separately. HD-MTX leucovorin nomograms, renal dose adjustments, count thresholds, and interacting-drug hold periods differ by regimen and institution. An individual order must use the active institutional protocol, real-time MTX assay, and oncology-pharmacy guidance. This educational chapter is not a substitute for patient-specific hematology, neuro-oncology, nephrology, and pharmacy management.
+
+
+### December 9, 2026 supplement — regimen selection
+
+See the [CNS Therapies & Prescribing Reference](therapies.html#pcnsl) for a comparison of published R-MPV, MT-R, MATRix, MBVP and CYVE/EA platforms. Do not interchange trial calendars with institutional order sets. MBVP is the methotrexate, carmustine, etoposide and prednisone backbone evaluated with or without rituximab in HOVON 105/ALLG NHL24. CYVE is a cytarabine/etoposide platform; age-specific institutional schedules require verification against active orders. Internal MSK protocols remain private.
