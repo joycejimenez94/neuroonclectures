@@ -303,6 +303,8 @@ Safety:
 
 ### 8.4 Tirabrutinib
 
+**December 22, 2026 clarification (supersedes the historical approval-status discussion below):** Tirabrutinib (Velexbru) received [accelerated U.S. FDA approval on December 3, 2026](https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma) for adult PCNSL after prior therapy that included an HD-MTX-based regimen. It is not established as frontline therapy. The PROSPECT publication reported 32/48 responses (67%, including one enrolled patient later diagnosed with glioblastoma); the FDA PCNSL efficacy population had 32/47 responses (68%). Both analyses report a median response duration of 9.3 months; these are not independent trials or comparative PFS results. Complete response rates include unconfirmed complete responses. See [PROSPECT Table 2](https://ashpublications.org/blood/article-pdf/doi/10.1182/blood.2026034926/2593741/blood.2026034926.pdf#page=35), the [full U.S. label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca), and the December 9 supplement below.
+
 **Trial dose:** **480 mg orally once daily**, under the study's fasting conditions.
 
 - Japanese phase I/II: ORR 64%, median PFS 2.9 months overall; one treatment-related fatal PJP/interstitial lung disease.
