@@ -354,7 +354,7 @@ Clinical deterioration from infection, hydrocephalus, seizure, medication, metab
 | IT trastuzumab 150 mg | Phase II; 19 HER2+ breast LM | 74% neurologic-PFS at 8 wk; LM-PFS 5.9 mo; OS 7.9 mo | Small, no randomized comparator; heavily pretreated. |
 | DEPOSEIN | Randomized phase III; breast LM; systemic therapy ± intra-CSF liposomal cytarabine | LM-PFS 3.8 vs 2.2 mo; no significant OS/QoL advantage | Liposomal cytarabine access is limited; breast-only; systemic regimens heterogeneous. |
 | IT/IV nivolumab | Phase I/1b; melanoma LM | Feasible; recommended IT 50 mg + IV 240 mg q2wk; OS 4.9 mo | Early single-arm safety study; investigational. |
-| Randomized pCSI vs IFRT, final 2025 report | Phase II; randomized NSCLC/breast LM, exploratory other tumors; 30 Gy ×10 | CNS-PFS 8.2 vs 2.3 mo; OS 11.3 vs 4.9 mo | Small; changed both modality and treated volume; proton access/selection limit generalizability. |
+| Randomized pCSI vs IFRT, final 2025 report | Phase II; randomized NSCLC/breast LM, exploratory other tumors; 30 Gy total in 10 daily fractions (3 Gy per fraction; RBE-weighted for protons) | CNS-PFS 8.2 vs 2.3 mo; OS 11.3 vs 4.9 mo | Small; changed both modality and treated volume; proton access/selection limit generalizability. |
 
 Historical trials comparing methotrexate, cytarabine and thiotepa generally show median survivals of only a few months and no clearly superior universal agent. Modern outcomes are driven by patient selection, systemic tumor biology, improved supportive care and multimodality treatment; cross-trial comparisons are unreliable.
 
@@ -421,7 +421,7 @@ A 65-year-old with EGFR exon 19–deleted NSCLC on osimertinib 80 mg develops ra
 1. Le Rhun E, et al. Leptomeningeal metastasis from solid tumours: EANO–ESMO Clinical Practice Guideline. *ESMO Open.* 2023;8:101624. [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC10619142/)
 2. Wilcox JA, et al. Leptomeningeal metastases from solid tumors: SNO and ASCO consensus review. *Neuro-Oncology.* 2024;26:1781–1802. [Consensus](https://academic.oup.com/neuro-oncology/article/26/10/1781/7696834)
 3. NCCN Clinical Practice Guidelines in Oncology: Central Nervous System Cancers. [Official guideline page](https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1425)
-4. Yang TJ, et al. Proton craniospinal irradiation for patients with leptomeningeal metastasis: randomized phase II final analysis. *JAMA Oncol.* 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40906462/)
+4. Yang JT, et al. Proton craniospinal irradiation for patients with leptomeningeal metastasis: randomized phase II final analysis. *JAMA Oncol.* 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40906462/)
 5. Yang JCH, et al. Osimertinib in EGFR-mutant NSCLC and leptomeningeal metastases: BLOOM. *J Clin Oncol.* 2020;38:538–547. [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC7030895/)
 6. Murthy RK, et al. Tucatinib–trastuzumab–capecitabine for HER2-positive breast-cancer LM: TBCRC049. 2026. [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC13035468/)
 7. Oberkampf F, et al. Phase II intrathecal trastuzumab in HER2-positive breast-cancer LM. *Neuro-Oncology.* 2023;25:365–374. [Open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC9925703/)
